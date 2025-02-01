@@ -1,7 +1,7 @@
 File is work in progress...
 
 ## MacOS
-- Download the latest macos package from https://file.nulsch.de/mbapi2020
+- [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0-beta.1) the latest macos package
 - Install the package
 - Run the app "MBAPI2020 Token Helper"
   1. Click "Start Authentication", a MacOS warning will appear - click on continue
@@ -10,7 +10,7 @@ File is work in progress...
 
 ## Windows (10 or higher)
 - [Download](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and Install .NET Core 8
-- [Download](https://file.nulsch.de/mbapi2020) the latest package for your processor architecture
+- [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0-beta.1) the latest package for your processor architecture
 - Unzip the file
 - Start `mb-token-requester.exe`
   1. The app will open a standard browser window
@@ -19,7 +19,7 @@ File is work in progress...
 
 ## Linux - HELP NEEDED
 - [Download](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and Install .NET Core 8
-- [Download](https://file.nulsch.de/mbapi2020) the latest package for your processor architecture
+- [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0-beta.1) the latest package for your processor architecture
 - Here we need some text on how to create and register a .desktop file
   ```
   [Desktop Entry]
