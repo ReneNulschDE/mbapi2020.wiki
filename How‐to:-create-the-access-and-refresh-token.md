@@ -17,3 +17,18 @@ File is work in progress...
   2. Enter you're MB credentials and allow the URlhandler process start
   3. At the end of the process, the Tokens are visible in the app.
 
+## Linux - HELP NEEDED
+- [Download](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and Install .NET Core 8
+- [Download](https://file.nulsch.de/mbapi2020) the latest package for your processor architecture
+- Here we need some text on how to create and register a .desktop file
+  ```
+  [Desktop Entry]
+  Version=1.0
+  Type=Application
+  Name=MBTockenCreator
+  Exec=~/FILELOCATION/mb-token-requestor %u
+  Icon=
+  MimeType=x-scheme-handler/rismycar;
+  Terminal=True
+  ```
+
