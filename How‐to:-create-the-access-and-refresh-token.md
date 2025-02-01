@@ -10,7 +10,7 @@ File is work in progress...
 
 ## Windows (10 or higher)
 - [Download](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and Install .NET Core 8
-- [Download](https://file.nulsch.de/mbapi2020) the latest package from for your processor architecture
+- [Download](https://file.nulsch.de/mbapi2020) the latest package for your processor architecture
 - Unzip the file
 - Start `mb-token-requester.exe`
   1. The app will open a standard browser window
