@@ -1,7 +1,7 @@
 File is work in progress...
 
 ## MacOS
-- [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0-beta.1) the latest macos package
+- [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0) the latest macos package
 - Install the package
 - Run the app "MBAPI2020 Token Helper"
   1. Click "Start Authentication", a MacOS warning will appear - click on continue
@@ -10,7 +10,7 @@ File is work in progress...
 
 ## Windows (10 or higher)
 - [Download](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and install the .NET Runtime 8
-- [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0-beta.1) the latest package for your processor architecture
+- [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0) the latest package for your processor architecture
 - Unzip the file
 - Start `mb-token-requester.exe`
   1. The app will open a standard browser window
@@ -23,7 +23,7 @@ Most desktop distributions like CentOS Stream, Debian, Fedora, Ubuntu, and deriv
 Step 4 and 5 can be different in your distro. Tested with Ubuntu 24.10
 
 1. [Download](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and install the .NET Runtime 8
-2. [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0-beta.1) the latest package ()
+2. [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0) the latest package ()
 3. Modify the `mb-shortcut-handler.desktop` file and set the correct file location in the line "Exec..."
 4. Copy the file `mb-shortcut-handler.desktop` to `~/.local/share/applications/`
 5. Run `update-desktop-database -v ~/.local/share/applications` to update the mimetype-cache
