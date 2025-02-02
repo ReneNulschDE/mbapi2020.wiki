@@ -19,6 +19,7 @@ File is work in progress...
 
 ## Linux-x64 
 Most desktop distributions like CentOS Stream, Debian, Fedora, Ubuntu, and derivatives) only
+
 Step 4 and 5 can be different in your distro. Tested with Ubuntu 24.10
 
 1. [Download](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and Install .NET Core 8
