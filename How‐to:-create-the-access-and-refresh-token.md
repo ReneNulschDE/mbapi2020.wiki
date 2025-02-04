@@ -1,6 +1,7 @@
 File is work in progress...
 
 ## MacOS
+- Minimum MacOS version: 15
 - [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0) the latest macos package
 - Install the package
 - Run the app "MBAPI2020 Token Helper"
