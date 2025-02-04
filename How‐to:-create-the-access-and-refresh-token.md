@@ -14,6 +14,7 @@ File is work in progress...
 - [Download](https://github.com/ReneNulschDE/mbapi2020/releases/tag/v0.23.0) the latest package for your processor architecture
 - Unzip the file
 - Start `mb-token-requester.exe`
+  Note: Do not start it from a network share as this will prevent the needed inter-process communication
   1. The app will open a standard browser window
   2. Enter you're MB credentials and allow the URlhandler process start
   3. At the end of the process, the Tokens are visible in the app.
